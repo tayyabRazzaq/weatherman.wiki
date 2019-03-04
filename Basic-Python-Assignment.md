@@ -27,12 +27,14 @@ weatherman.py -c 2011/03 /path/to/files
 
 4. For a given month draw one horizontal bar chart on the console for the highest and lowest temperature on each day. The highest in red and lowest in blue.
 
-weatherman.py -c 2011/3 /path/to/files
+weatherman.py -h 2011/3 /path/to/files
 March 2011
 * 01 -----------++++++++++++++++++++++++ 11C - 25C
 * 02 --------+++++++++++++++++++++ 08C - 22C
 
 
-make sure `-` should be in color blue and `+` should be in red color indicating blue `-` as lowest temperature and red `+` as highest temperature
+make sure `-` should be in color blue and `+` should be in red color indicating blue `-` as the lowest temperature and red `+` as the highest temperature.
+
+Outputs are not tested properly so it may vary with your result. The purpose of this assignment is to practice a better way of writing code.
 
 Use [weatherman](https://github.com/tayyabRazzaq/weatherman) for source code control. Please make sure to follow the instructions in repo's Readme file. 
