@@ -35,6 +35,6 @@ March 2011
 
 make sure `-` should be in color blue and `+` should be in red color indicating blue `-` as the lowest temperature and red `+` as the highest temperature.
 
-Outputs are not tested properly so it may vary with your result. The purpose of this assignment is to practice a better way of writing code.
+Outputs are not tested properly so it may vary with your result. The purpose of this assignment is to practice a better way of writing code. In some files, some data is missing so you have to set some default value in your code if the value doesn't exist in the file.
 
 Use [weatherman](https://github.com/tayyabRazzaq/weatherman) for source code control. Please make sure to follow the instructions in repo's Readme file. 
